@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Hollow — a gardening game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="calendar-panel">
+    <div id="cal-title">🌸 Spring · Day 1/7 · Year 1</div>
+    <div id="cal-weather">Today ☀️ Sunny</div>
+    <div id="cal-grid" aria-label="Season calendar"></div>
+  </div>
+  <div id="hud-panel">
+    <span id="hud-coins">🪙 60 coins</span>
+    <span id="hud-renown">⭐ Renown 0</span>
+    <span id="hud-goal">🎯 Spring goal: earn 120</span>
+    <span id="hud-stamina">☀️ Energy 24/24</span>
+    <div id="stamina-bar"><div id="stamina-fill"></div></div>
+    <button id="sleep-btn">🌙 Sleep — end the day (Enter)</button>
+  </div>
+</header>
+<main id="layout">
+  <div id="left-col">
+  <section id="garden-wrap">
+    <canvas id="garden" width="880" height="600" aria-label="Sunpatch Hollow garden beds"></canvas>
+    <div id="day-summary" style="display:none">
+      <strong id="summary-title">A new day</strong>
+      <div id="summary-lines"></div>
+      <button id="summary-close">Start the day</button>
+    </div>
+  </section>
+  <div id="log" role="status" aria-live="polite"></div>
+  <div id="help">Click a bed to use the held tool · Arrows/WASD move · 1–5 tools · Q/E seeds · Space apply · Enter sleep. Water &amp; soil carry overnight — plant for the season!</div>
+  </div>
+  <aside id="side-panel">
+    <h2>🧰 Tools</h2>
+    <div id="tool-row"></div>
+    <h2>🌱 Seeds in hand</h2>
+    <div id="seed-row"></div>
+    <h2>🔍 Selected bed</h2>
+    <div id="plot-info"></div>
+    <h2>🎒 Inventory — seeds &amp; harvest</h2>
+    <div id="inventory"></div>
+    <button id="sell-btn">Sell basket (0 coins)</button>
+    <h2>🏪 Seed shop</h2>
+    <div id="shop"></div>
+  </aside>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
